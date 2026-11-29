@@ -118,8 +118,8 @@ function bindViewToggle(manifest) {
   window.addEventListener("popstate", () => renderHome(manifest));
 }
 
-// Home page Play: a full-screen slideshow of every photo, album by album in
-// the site's album order.
+// Home page Play: a full-screen slideshow of every photo, in a fresh random
+// order each time it's started.
 function bindPlayAll(manifest) {
   const btn = document.getElementById("play-all");
   if (!btn || typeof Lightbox === "undefined") return;
@@ -132,8 +132,18 @@ function bindPlayAll(manifest) {
   btn.hidden = false;
   btn.addEventListener("click", () => {
     (window.dataLayer = window.dataLayer || []).push({ event: "slideshow_start", photo_count: list.length });
-    Lightbox.open(list, 0, "All photos", { slideshow: true });
+    Lightbox.open(shuffle(list), 0, "All photos", { slideshow: true });
   });
+}
+
+// Fisher-Yates shuffle of a copy; the original list is left in album order.
+function shuffle(items) {
+  const out = items.slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
 }
 
 // Resolve ?album= or ?tag= into one shape the grid/lightbox can render:

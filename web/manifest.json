@@ -1,12 +1,1667 @@
 {
-  "generatedAt": "2026-11-11T13:08:50Z",
+  "generatedAt": "2026-11-29T22:16:43Z",
   "imageBase": "https://img11-photos.chaitanyayeole7.workers.dev/",
   "albums": [
+    {
+      "name": "OK COMPUTER",
+      "slug": "ok-computer",
+      "date": "2026-11-15",
+      "order": 1,
+      "dateLabel": "Nov 2026",
+      "description": null,
+      "photoCount": 17,
+      "photos": [
+        {
+          "slug": "ok-computer-01",
+          "thumb": "thumbs/ok-computer/ok-computer-01.webp?v=197211e0",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-01.avif?v=197211e0",
+          "full": "full/ok-computer/ok-computer-01.webp?v=197211e0",
+          "fullAvif": "full/ok-computer/ok-computer-01.avif?v=197211e0",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-01.webp?v=197211e0",
+              "avif": "full-1600/ok-computer/ok-computer-01.avif?v=197211e0"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-01.webp?v=197211e0",
+              "avif": "full/ok-computer/ok-computer-01.avif?v=197211e0"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-01.webp?v=197211e0",
+              "avif": "full-3840/ok-computer/ok-computer-01.avif?v=197211e0"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "22.1mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T09:05"
+          }
+        },
+        {
+          "slug": "ok-computer-02",
+          "thumb": "thumbs/ok-computer/ok-computer-02.webp?v=be414128",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-02.avif?v=be414128",
+          "full": "full/ok-computer/ok-computer-02.webp?v=be414128",
+          "fullAvif": "full/ok-computer/ok-computer-02.avif?v=be414128",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-02.webp?v=be414128",
+              "avif": "full-1600/ok-computer/ok-computer-02.avif?v=be414128"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-02.webp?v=be414128",
+              "avif": "full/ok-computer/ok-computer-02.avif?v=be414128"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-02.webp?v=be414128",
+              "avif": "full-3840/ok-computer/ok-computer-02.avif?v=be414128"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "street",
+            "people",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "44.5mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T08:57"
+          }
+        },
+        {
+          "slug": "ok-computer-03",
+          "thumb": "thumbs/ok-computer/ok-computer-03.webp?v=f673e446",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-03.avif?v=f673e446",
+          "full": "full/ok-computer/ok-computer-03.webp?v=f673e446",
+          "fullAvif": "full/ok-computer/ok-computer-03.avif?v=f673e446",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-03.webp?v=f673e446",
+              "avif": "full-1600/ok-computer/ok-computer-03.avif?v=f673e446"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-03.webp?v=f673e446",
+              "avif": "full/ok-computer/ok-computer-03.avif?v=f673e446"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-03.webp?v=f673e446",
+              "avif": "full-3840/ok-computer/ok-computer-03.avif?v=f673e446"
+            }
+          ],
+          "width": 2200,
+          "height": 2192,
+          "thumbWidth": 800,
+          "thumbHeight": 797,
+          "tags": [
+            "b&w",
+            "people",
+            "street",
+            "fake plastic trees"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "27.1mm",
+            "aperture": "f/5.6",
+            "shutter": "1/100s",
+            "iso": "ISO 500",
+            "ev": "+1 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T08:52"
+          }
+        },
+        {
+          "slug": "ok-computer-04",
+          "thumb": "thumbs/ok-computer/ok-computer-04.webp?v=a3455b0f",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-04.avif?v=a3455b0f",
+          "full": "full/ok-computer/ok-computer-04.webp?v=a3455b0f",
+          "fullAvif": "full/ok-computer/ok-computer-04.avif?v=a3455b0f",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-04.webp?v=a3455b0f",
+              "avif": "full-1600/ok-computer/ok-computer-04.avif?v=a3455b0f"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-04.webp?v=a3455b0f",
+              "avif": "full/ok-computer/ok-computer-04.avif?v=a3455b0f"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-04.webp?v=a3455b0f",
+              "avif": "full-3840/ok-computer/ok-computer-04.avif?v=a3455b0f"
+            }
+          ],
+          "width": 2200,
+          "height": 2195,
+          "thumbWidth": 800,
+          "thumbHeight": 798,
+          "tags": [
+            "b&w",
+            "fake plastic trees",
+            "sky",
+            "silhouette"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/5.6",
+            "shutter": "1/2700s",
+            "iso": "ISO 160",
+            "ev": "-1.3 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T09:11"
+          }
+        },
+        {
+          "slug": "ok-computer-05",
+          "thumb": "thumbs/ok-computer/ok-computer-05.webp?v=c729d688",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-05.avif?v=c729d688",
+          "full": "full/ok-computer/ok-computer-05.webp?v=c729d688",
+          "fullAvif": "full/ok-computer/ok-computer-05.avif?v=c729d688",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-05.webp?v=c729d688",
+              "avif": "full-1600/ok-computer/ok-computer-05.avif?v=c729d688"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-05.webp?v=c729d688",
+              "avif": "full/ok-computer/ok-computer-05.avif?v=c729d688"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-05.webp?v=c729d688",
+              "avif": "full-3840/ok-computer/ok-computer-05.avif?v=c729d688"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "sky"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "22.1mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T09:12"
+          }
+        },
+        {
+          "slug": "ok-computer-06",
+          "thumb": "thumbs/ok-computer/ok-computer-06.webp?v=097c63ad",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-06.avif?v=097c63ad",
+          "full": "full/ok-computer/ok-computer-06.webp?v=097c63ad",
+          "fullAvif": "full/ok-computer/ok-computer-06.avif?v=097c63ad",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-06.webp?v=097c63ad",
+              "avif": "full-1600/ok-computer/ok-computer-06.avif?v=097c63ad"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-06.webp?v=097c63ad",
+              "avif": "full/ok-computer/ok-computer-06.avif?v=097c63ad"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-06.webp?v=097c63ad",
+              "avif": "full-3840/ok-computer/ok-computer-06.avif?v=097c63ad"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "21.5mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-2.3 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T10:29"
+          }
+        },
+        {
+          "slug": "ok-computer-07",
+          "thumb": "thumbs/ok-computer/ok-computer-07.webp?v=c20ae3bd",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-07.avif?v=c20ae3bd",
+          "full": "full/ok-computer/ok-computer-07.webp?v=c20ae3bd",
+          "fullAvif": "full/ok-computer/ok-computer-07.avif?v=c20ae3bd",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-07.webp?v=c20ae3bd",
+              "avif": "full-1600/ok-computer/ok-computer-07.avif?v=c20ae3bd"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-07.webp?v=c20ae3bd",
+              "avif": "full/ok-computer/ok-computer-07.avif?v=c20ae3bd"
+            },
+            {
+              "edge": 3642,
+              "webp": "full-3840/ok-computer/ok-computer-07.webp?v=c20ae3bd",
+              "avif": "full-3840/ok-computer/ok-computer-07.avif?v=c20ae3bd"
+            }
+          ],
+          "width": 2200,
+          "height": 2196,
+          "thumbWidth": 800,
+          "thumbHeight": 799,
+          "tags": [
+            "motion",
+            "still life"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/8",
+            "shutter": "1s",
+            "iso": "ISO 160",
+            "ev": "-0.3 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-15T14:48"
+          }
+        },
+        {
+          "slug": "ok-computer-08",
+          "thumb": "thumbs/ok-computer/ok-computer-08.webp?v=61461986",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-08.avif?v=61461986",
+          "full": "full/ok-computer/ok-computer-08.webp?v=61461986",
+          "fullAvif": "full/ok-computer/ok-computer-08.avif?v=61461986",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-08.webp?v=61461986",
+              "avif": "full-1600/ok-computer/ok-computer-08.avif?v=61461986"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-08.webp?v=61461986",
+              "avif": "full/ok-computer/ok-computer-08.avif?v=61461986"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-08.webp?v=61461986",
+              "avif": "full-3840/ok-computer/ok-computer-08.avif?v=61461986"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "street",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T08:58"
+          }
+        },
+        {
+          "slug": "ok-computer-09",
+          "thumb": "thumbs/ok-computer/ok-computer-09.webp?v=bf9765da",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-09.avif?v=bf9765da",
+          "full": "full/ok-computer/ok-computer-09.webp?v=bf9765da",
+          "fullAvif": "full/ok-computer/ok-computer-09.avif?v=bf9765da",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-09.webp?v=bf9765da",
+              "avif": "full-1600/ok-computer/ok-computer-09.avif?v=bf9765da"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-09.webp?v=bf9765da",
+              "avif": "full/ok-computer/ok-computer-09.avif?v=bf9765da"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-09.webp?v=bf9765da",
+              "avif": "full-3840/ok-computer/ok-computer-09.avif?v=bf9765da"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "lights",
+            "architecture",
+            "people"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "23.5mm",
+            "aperture": "f/11",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.3 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T11:04"
+          }
+        },
+        {
+          "slug": "ok-computer-10",
+          "thumb": "thumbs/ok-computer/ok-computer-10.webp?v=fc69e587",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-10.avif?v=fc69e587",
+          "full": "full/ok-computer/ok-computer-10.webp?v=fc69e587",
+          "fullAvif": "full/ok-computer/ok-computer-10.avif?v=fc69e587",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-10.webp?v=fc69e587",
+              "avif": "full-1600/ok-computer/ok-computer-10.avif?v=fc69e587"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-10.webp?v=fc69e587",
+              "avif": "full/ok-computer/ok-computer-10.avif?v=fc69e587"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-10.webp?v=fc69e587",
+              "avif": "full-3840/ok-computer/ok-computer-10.avif?v=fc69e587"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "sky"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T08:56"
+          }
+        },
+        {
+          "slug": "ok-computer-11",
+          "thumb": "thumbs/ok-computer/ok-computer-11.webp?v=89227cf5",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-11.avif?v=89227cf5",
+          "full": "full/ok-computer/ok-computer-11.webp?v=89227cf5",
+          "fullAvif": "full/ok-computer/ok-computer-11.avif?v=89227cf5",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-11.webp?v=89227cf5",
+              "avif": "full-1600/ok-computer/ok-computer-11.avif?v=89227cf5"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-11.webp?v=89227cf5",
+              "avif": "full/ok-computer/ok-computer-11.avif?v=89227cf5"
+            },
+            {
+              "edge": 3354,
+              "webp": "full-3840/ok-computer/ok-computer-11.webp?v=89227cf5",
+              "avif": "full-3840/ok-computer/ok-computer-11.avif?v=89227cf5"
+            }
+          ],
+          "width": 2200,
+          "height": 2184,
+          "thumbWidth": 800,
+          "thumbHeight": 794,
+          "tags": [
+            "lights",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "27.1mm",
+            "aperture": "f/13",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T10:45"
+          }
+        },
+        {
+          "slug": "ok-computer-12",
+          "thumb": "thumbs/ok-computer/ok-computer-12.webp?v=a38867b0",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-12.avif?v=a38867b0",
+          "full": "full/ok-computer/ok-computer-12.webp?v=a38867b0",
+          "fullAvif": "full/ok-computer/ok-computer-12.avif?v=a38867b0",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-12.webp?v=a38867b0",
+              "avif": "full-1600/ok-computer/ok-computer-12.avif?v=a38867b0"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-12.webp?v=a38867b0",
+              "avif": "full/ok-computer/ok-computer-12.avif?v=a38867b0"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-12.webp?v=a38867b0",
+              "avif": "full-3840/ok-computer/ok-computer-12.avif?v=a38867b0"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "still life",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/5",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.3 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-15T15:06"
+          }
+        },
+        {
+          "slug": "ok-computer-13",
+          "thumb": "thumbs/ok-computer/ok-computer-13.webp?v=b7e0c9cb",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-13.avif?v=b7e0c9cb",
+          "full": "full/ok-computer/ok-computer-13.webp?v=b7e0c9cb",
+          "fullAvif": "full/ok-computer/ok-computer-13.avif?v=b7e0c9cb",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-13.webp?v=b7e0c9cb",
+              "avif": "full-1600/ok-computer/ok-computer-13.avif?v=b7e0c9cb"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-13.webp?v=b7e0c9cb",
+              "avif": "full/ok-computer/ok-computer-13.avif?v=b7e0c9cb"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-13.webp?v=b7e0c9cb",
+              "avif": "full-3840/ok-computer/ok-computer-13.avif?v=b7e0c9cb"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "sky",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T08:39"
+          }
+        },
+        {
+          "slug": "ok-computer-14",
+          "thumb": "thumbs/ok-computer/ok-computer-14.webp?v=76371b6c",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-14.avif?v=76371b6c",
+          "full": "full/ok-computer/ok-computer-14.webp?v=76371b6c",
+          "fullAvif": "full/ok-computer/ok-computer-14.avif?v=76371b6c",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-14.webp?v=76371b6c",
+              "avif": "full-1600/ok-computer/ok-computer-14.avif?v=76371b6c"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-14.webp?v=76371b6c",
+              "avif": "full/ok-computer/ok-computer-14.avif?v=76371b6c"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-14.webp?v=76371b6c",
+              "avif": "full-3840/ok-computer/ok-computer-14.avif?v=76371b6c"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "landscape"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "28.8mm",
+            "aperture": "f/20",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T08:55"
+          }
+        },
+        {
+          "slug": "ok-computer-15",
+          "thumb": "thumbs/ok-computer/ok-computer-15.webp?v=24eaac6f",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-15.avif?v=24eaac6f",
+          "full": "full/ok-computer/ok-computer-15.webp?v=24eaac6f",
+          "fullAvif": "full/ok-computer/ok-computer-15.avif?v=24eaac6f",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-15.webp?v=24eaac6f",
+              "avif": "full-1600/ok-computer/ok-computer-15.avif?v=24eaac6f"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-15.webp?v=24eaac6f",
+              "avif": "full/ok-computer/ok-computer-15.avif?v=24eaac6f"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-15.webp?v=24eaac6f",
+              "avif": "full-3840/ok-computer/ok-computer-15.avif?v=24eaac6f"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "sky"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T08:55"
+          }
+        },
+        {
+          "slug": "ok-computer-16",
+          "thumb": "thumbs/ok-computer/ok-computer-16.webp?v=1afa3cb3",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-16.avif?v=1afa3cb3",
+          "full": "full/ok-computer/ok-computer-16.webp?v=1afa3cb3",
+          "fullAvif": "full/ok-computer/ok-computer-16.avif?v=1afa3cb3",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-16.webp?v=1afa3cb3",
+              "avif": "full-1600/ok-computer/ok-computer-16.avif?v=1afa3cb3"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-16.webp?v=1afa3cb3",
+              "avif": "full/ok-computer/ok-computer-16.avif?v=1afa3cb3"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-16.webp?v=1afa3cb3",
+              "avif": "full-3840/ok-computer/ok-computer-16.avif?v=1afa3cb3"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "fake plastic trees",
+            "sky",
+            "motion"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-0.7 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T08:56"
+          }
+        },
+        {
+          "slug": "ok-computer-17",
+          "thumb": "thumbs/ok-computer/ok-computer-17.webp?v=ca2dd2f8",
+          "thumbAvif": "thumbs/ok-computer/ok-computer-17.avif?v=ca2dd2f8",
+          "full": "full/ok-computer/ok-computer-17.webp?v=ca2dd2f8",
+          "fullAvif": "full/ok-computer/ok-computer-17.avif?v=ca2dd2f8",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/ok-computer/ok-computer-17.webp?v=ca2dd2f8",
+              "avif": "full-1600/ok-computer/ok-computer-17.avif?v=ca2dd2f8"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/ok-computer/ok-computer-17.webp?v=ca2dd2f8",
+              "avif": "full/ok-computer/ok-computer-17.avif?v=ca2dd2f8"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/ok-computer/ok-computer-17.webp?v=ca2dd2f8",
+              "avif": "full-3840/ok-computer/ok-computer-17.avif?v=ca2dd2f8"
+            }
+          ],
+          "width": 2200,
+          "height": 2200,
+          "thumbWidth": 800,
+          "thumbHeight": 800,
+          "tags": [
+            "architecture",
+            "people",
+            "silhouette"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "21.5mm",
+            "aperture": "f/22",
+            "shutter": "1/2s",
+            "iso": "ISO 160",
+            "ev": "-1.3 EV",
+            "film": "Eterna Bleach Bypass",
+            "recipe": "Grain strong \u00b7 Color chrome strong \u00b7 Chrome blue strong \u00b7 Highlights +3 \u00b7 Shadows +3 \u00b7 Incandescent WB",
+            "taken": "2026-11-28T10:29"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SPPU",
+      "slug": "sppu",
+      "date": "2026-11-28",
+      "order": 2,
+      "dateLabel": "Nov 2026",
+      "description": null,
+      "photoCount": 13,
+      "photos": [
+        {
+          "slug": "sppu-01",
+          "thumb": "thumbs/sppu/sppu-01.webp?v=7f5bd1ac",
+          "thumbAvif": "thumbs/sppu/sppu-01.avif?v=7f5bd1ac",
+          "full": "full/sppu/sppu-01.webp?v=7f5bd1ac",
+          "fullAvif": "full/sppu/sppu-01.avif?v=7f5bd1ac",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-01.webp?v=7f5bd1ac",
+              "avif": "full-1600/sppu/sppu-01.avif?v=7f5bd1ac"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-01.webp?v=7f5bd1ac",
+              "avif": "full/sppu/sppu-01.avif?v=7f5bd1ac"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-01.webp?v=7f5bd1ac",
+              "avif": "full-3840/sppu/sppu-01.avif?v=7f5bd1ac"
+            }
+          ],
+          "width": 1468,
+          "height": 2200,
+          "thumbWidth": 534,
+          "thumbHeight": 800,
+          "tags": [
+            "still life",
+            "art",
+            "lights"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "28mm",
+            "aperture": "f/5.6",
+            "shutter": "1/120s",
+            "iso": "ISO 320",
+            "ev": "-1.3 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T11:06"
+          }
+        },
+        {
+          "slug": "sppu-02",
+          "thumb": "thumbs/sppu/sppu-02.webp?v=f2923e95",
+          "thumbAvif": "thumbs/sppu/sppu-02.avif?v=f2923e95",
+          "full": "full/sppu/sppu-02.webp?v=f2923e95",
+          "fullAvif": "full/sppu/sppu-02.avif?v=f2923e95",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-02.webp?v=f2923e95",
+              "avif": "full-1600/sppu/sppu-02.avif?v=f2923e95"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-02.webp?v=f2923e95",
+              "avif": "full/sppu/sppu-02.avif?v=f2923e95"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-02.webp?v=f2923e95",
+              "avif": "full-3840/sppu/sppu-02.avif?v=f2923e95"
+            }
+          ],
+          "width": 1467,
+          "height": 2200,
+          "thumbWidth": 533,
+          "thumbHeight": 800,
+          "tags": [
+            "architecture",
+            "sky"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/10",
+            "shutter": "1/3500s",
+            "iso": "ISO 640",
+            "ev": "-1.7 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T10:51"
+          }
+        },
+        {
+          "slug": "sppu-03",
+          "thumb": "thumbs/sppu/sppu-03.webp?v=f3594263",
+          "thumbAvif": "thumbs/sppu/sppu-03.avif?v=f3594263",
+          "full": "full/sppu/sppu-03.webp?v=f3594263",
+          "fullAvif": "full/sppu/sppu-03.avif?v=f3594263",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-03.webp?v=f3594263",
+              "avif": "full-1600/sppu/sppu-03.avif?v=f3594263"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-03.webp?v=f3594263",
+              "avif": "full/sppu/sppu-03.avif?v=f3594263"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-03.webp?v=f3594263",
+              "avif": "full-3840/sppu/sppu-03.avif?v=f3594263"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "architecture",
+            "window"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/1500s",
+            "iso": "ISO 160",
+            "ev": "-1.7 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T10:49"
+          }
+        },
+        {
+          "slug": "sppu-04",
+          "thumb": "thumbs/sppu/sppu-04.webp?v=fa30edd6",
+          "thumbAvif": "thumbs/sppu/sppu-04.avif?v=fa30edd6",
+          "full": "full/sppu/sppu-04.webp?v=fa30edd6",
+          "fullAvif": "full/sppu/sppu-04.avif?v=fa30edd6",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-04.webp?v=fa30edd6",
+              "avif": "full-1600/sppu/sppu-04.avif?v=fa30edd6"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-04.webp?v=fa30edd6",
+              "avif": "full/sppu/sppu-04.avif?v=fa30edd6"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-04.webp?v=fa30edd6",
+              "avif": "full-3840/sppu/sppu-04.avif?v=fa30edd6"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "architecture",
+            "art",
+            "lights"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "44.5mm",
+            "aperture": "f/5.6",
+            "shutter": "1/125s",
+            "iso": "ISO 640",
+            "ev": "-1.7 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T10:54"
+          }
+        },
+        {
+          "slug": "sppu-05",
+          "thumb": "thumbs/sppu/sppu-05.webp?v=7c788e3b",
+          "thumbAvif": "thumbs/sppu/sppu-05.avif?v=7c788e3b",
+          "full": "full/sppu/sppu-05.webp?v=7c788e3b",
+          "fullAvif": "full/sppu/sppu-05.avif?v=7c788e3b",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-05.webp?v=7c788e3b",
+              "avif": "full-1600/sppu/sppu-05.avif?v=7c788e3b"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-05.webp?v=7c788e3b",
+              "avif": "full/sppu/sppu-05.avif?v=7c788e3b"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-05.webp?v=7c788e3b",
+              "avif": "full-3840/sppu/sppu-05.avif?v=7c788e3b"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "architecture",
+            "lights",
+            "window"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "27.1mm",
+            "aperture": "f/4.4",
+            "shutter": "1/100s",
+            "iso": "ISO 400",
+            "ev": "-0.7 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T11:02"
+          }
+        },
+        {
+          "slug": "sppu-06",
+          "thumb": "thumbs/sppu/sppu-06.webp?v=87f32ed6",
+          "thumbAvif": "thumbs/sppu/sppu-06.avif?v=87f32ed6",
+          "full": "full/sppu/sppu-06.webp?v=87f32ed6",
+          "fullAvif": "full/sppu/sppu-06.avif?v=87f32ed6",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-06.webp?v=87f32ed6",
+              "avif": "full-1600/sppu/sppu-06.avif?v=87f32ed6"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-06.webp?v=87f32ed6",
+              "avif": "full/sppu/sppu-06.avif?v=87f32ed6"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-06.webp?v=87f32ed6",
+              "avif": "full-3840/sppu/sppu-06.avif?v=87f32ed6"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "architecture",
+            "art"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/140s",
+            "iso": "ISO 1600",
+            "ev": "-0.7 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T10:57"
+          }
+        },
+        {
+          "slug": "sppu-07",
+          "thumb": "thumbs/sppu/sppu-07.webp?v=8218abe9",
+          "thumbAvif": "thumbs/sppu/sppu-07.avif?v=8218abe9",
+          "full": "full/sppu/sppu-07.webp?v=8218abe9",
+          "fullAvif": "full/sppu/sppu-07.avif?v=8218abe9",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-07.webp?v=8218abe9",
+              "avif": "full-1600/sppu/sppu-07.avif?v=8218abe9"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-07.webp?v=8218abe9",
+              "avif": "full/sppu/sppu-07.avif?v=8218abe9"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-07.webp?v=8218abe9",
+              "avif": "full-3840/sppu/sppu-07.avif?v=8218abe9"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "still life",
+            "fake plastic trees"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "24.2mm",
+            "aperture": "f/5.6",
+            "shutter": "1/500s",
+            "iso": "ISO 320",
+            "ev": "-1 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T10:32"
+          }
+        },
+        {
+          "slug": "sppu-08",
+          "thumb": "thumbs/sppu/sppu-08.webp?v=da5ce84c",
+          "thumbAvif": "thumbs/sppu/sppu-08.avif?v=da5ce84c",
+          "full": "full/sppu/sppu-08.webp?v=da5ce84c",
+          "fullAvif": "full/sppu/sppu-08.avif?v=da5ce84c",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-08.webp?v=da5ce84c",
+              "avif": "full-1600/sppu/sppu-08.avif?v=da5ce84c"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-08.webp?v=da5ce84c",
+              "avif": "full/sppu/sppu-08.avif?v=da5ce84c"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-08.webp?v=da5ce84c",
+              "avif": "full-3840/sppu/sppu-08.avif?v=da5ce84c"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "still life",
+            "fake plastic trees"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/280s",
+            "iso": "ISO 320",
+            "ev": "-1 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T10:32"
+          }
+        },
+        {
+          "slug": "sppu-09",
+          "thumb": "thumbs/sppu/sppu-09.webp?v=57da1b07",
+          "thumbAvif": "thumbs/sppu/sppu-09.avif?v=57da1b07",
+          "full": "full/sppu/sppu-09.webp?v=57da1b07",
+          "fullAvif": "full/sppu/sppu-09.avif?v=57da1b07",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-09.webp?v=57da1b07",
+              "avif": "full-1600/sppu/sppu-09.avif?v=57da1b07"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-09.webp?v=57da1b07",
+              "avif": "full/sppu/sppu-09.avif?v=57da1b07"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-09.webp?v=57da1b07",
+              "avif": "full-3840/sppu/sppu-09.avif?v=57da1b07"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "art",
+            "fake plastic trees"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "21.5mm",
+            "aperture": "f/5.6",
+            "shutter": "1/350s",
+            "iso": "ISO 320",
+            "ev": "-1.7 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T10:47"
+          }
+        },
+        {
+          "slug": "sppu-10",
+          "thumb": "thumbs/sppu/sppu-10.webp?v=164d777f",
+          "thumbAvif": "thumbs/sppu/sppu-10.avif?v=164d777f",
+          "full": "full/sppu/sppu-10.webp?v=164d777f",
+          "fullAvif": "full/sppu/sppu-10.avif?v=164d777f",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-10.webp?v=164d777f",
+              "avif": "full-1600/sppu/sppu-10.avif?v=164d777f"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-10.webp?v=164d777f",
+              "avif": "full/sppu/sppu-10.avif?v=164d777f"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-10.webp?v=164d777f",
+              "avif": "full-3840/sppu/sppu-10.avif?v=164d777f"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "flowers",
+            "fake plastic trees",
+            "sky"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/550s",
+            "iso": "ISO 320",
+            "ev": "-1 EV",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T09:17"
+          }
+        },
+        {
+          "slug": "sppu-11",
+          "thumb": "thumbs/sppu/sppu-11.webp?v=5ba042c3",
+          "thumbAvif": "thumbs/sppu/sppu-11.avif?v=5ba042c3",
+          "full": "full/sppu/sppu-11.webp?v=5ba042c3",
+          "fullAvif": "full/sppu/sppu-11.avif?v=5ba042c3",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-11.webp?v=5ba042c3",
+              "avif": "full-1600/sppu/sppu-11.avif?v=5ba042c3"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-11.webp?v=5ba042c3",
+              "avif": "full/sppu/sppu-11.avif?v=5ba042c3"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-11.webp?v=5ba042c3",
+              "avif": "full-3840/sppu/sppu-11.avif?v=5ba042c3"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "cars",
+            "street",
+            "fake plastic trees"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "43.2mm",
+            "aperture": "f/5.6",
+            "shutter": "1/350s",
+            "iso": "ISO 160",
+            "ev": "-2 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T08:31"
+          }
+        },
+        {
+          "slug": "sppu-12",
+          "thumb": "thumbs/sppu/sppu-12.webp?v=a542e9a7",
+          "thumbAvif": "thumbs/sppu/sppu-12.avif?v=a542e9a7",
+          "full": "full/sppu/sppu-12.webp?v=a542e9a7",
+          "fullAvif": "full/sppu/sppu-12.avif?v=a542e9a7",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-12.webp?v=a542e9a7",
+              "avif": "full-1600/sppu/sppu-12.avif?v=a542e9a7"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-12.webp?v=a542e9a7",
+              "avif": "full/sppu/sppu-12.avif?v=a542e9a7"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-12.webp?v=a542e9a7",
+              "avif": "full-3840/sppu/sppu-12.avif?v=a542e9a7"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "fake plastic trees",
+            "sun",
+            "silhouette"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/200s",
+            "iso": "ISO 320",
+            "film": "Velvia",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T08:59"
+          }
+        },
+        {
+          "slug": "sppu-13",
+          "thumb": "thumbs/sppu/sppu-13.webp?v=d1dafce6",
+          "thumbAvif": "thumbs/sppu/sppu-13.avif?v=d1dafce6",
+          "full": "full/sppu/sppu-13.webp?v=d1dafce6",
+          "fullAvif": "full/sppu/sppu-13.avif?v=d1dafce6",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/sppu/sppu-13.webp?v=d1dafce6",
+              "avif": "full-1600/sppu/sppu-13.avif?v=d1dafce6"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/sppu/sppu-13.webp?v=d1dafce6",
+              "avif": "full/sppu/sppu-13.avif?v=d1dafce6"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/sppu/sppu-13.webp?v=d1dafce6",
+              "avif": "full-3840/sppu/sppu-13.avif?v=d1dafce6"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "art",
+            "street",
+            "people"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/5.6",
+            "shutter": "1/125s",
+            "iso": "ISO 160",
+            "ev": "-0.3 EV",
+            "film": "Classic Chrome",
+            "recipe": "Auto WB",
+            "taken": "2026-11-28T08:05"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trees & skies & blacks & whites",
+      "slug": "trees-skies-blacks-whites",
+      "date": "2026-11-28",
+      "order": 3,
+      "dateLabel": "Nov 2026",
+      "description": null,
+      "photoCount": 7,
+      "photos": [
+        {
+          "slug": "trees-skies-b-w-01",
+          "thumb": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-01.webp?v=f9e40d04",
+          "thumbAvif": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-01.avif?v=f9e40d04",
+          "full": "full/trees-skies-blacks-whites/trees-skies-b-w-01.webp?v=f9e40d04",
+          "fullAvif": "full/trees-skies-blacks-whites/trees-skies-b-w-01.avif?v=f9e40d04",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-01.webp?v=f9e40d04",
+              "avif": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-01.avif?v=f9e40d04"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/trees-skies-blacks-whites/trees-skies-b-w-01.webp?v=f9e40d04",
+              "avif": "full/trees-skies-blacks-whites/trees-skies-b-w-01.avif?v=f9e40d04"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-01.webp?v=f9e40d04",
+              "avif": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-01.avif?v=f9e40d04"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "fake plastic trees",
+            "sky"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "21.5mm",
+            "aperture": "f/5.6",
+            "shutter": "1/280s",
+            "iso": "ISO 160",
+            "ev": "-0.3 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T10:29"
+          }
+        },
+        {
+          "slug": "trees-skies-b-w-02",
+          "thumb": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-02.webp?v=1f1627c7",
+          "thumbAvif": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-02.avif?v=1f1627c7",
+          "full": "full/trees-skies-blacks-whites/trees-skies-b-w-02.webp?v=1f1627c7",
+          "fullAvif": "full/trees-skies-blacks-whites/trees-skies-b-w-02.avif?v=1f1627c7",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-02.webp?v=1f1627c7",
+              "avif": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-02.avif?v=1f1627c7"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/trees-skies-blacks-whites/trees-skies-b-w-02.webp?v=1f1627c7",
+              "avif": "full/trees-skies-blacks-whites/trees-skies-b-w-02.avif?v=1f1627c7"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-02.webp?v=1f1627c7",
+              "avif": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-02.avif?v=1f1627c7"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "fake plastic trees",
+            "sky",
+            "clouds",
+            "silhouette"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/3200s",
+            "iso": "ISO 160",
+            "ev": "-2 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T08:35"
+          }
+        },
+        {
+          "slug": "trees-skies-b-w-03",
+          "thumb": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-03.webp?v=83bf0ea6",
+          "thumbAvif": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-03.avif?v=83bf0ea6",
+          "full": "full/trees-skies-blacks-whites/trees-skies-b-w-03.webp?v=83bf0ea6",
+          "fullAvif": "full/trees-skies-blacks-whites/trees-skies-b-w-03.avif?v=83bf0ea6",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-03.webp?v=83bf0ea6",
+              "avif": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-03.avif?v=83bf0ea6"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/trees-skies-blacks-whites/trees-skies-b-w-03.webp?v=83bf0ea6",
+              "avif": "full/trees-skies-blacks-whites/trees-skies-b-w-03.avif?v=83bf0ea6"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-03.webp?v=83bf0ea6",
+              "avif": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-03.avif?v=83bf0ea6"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "fake plastic trees",
+            "sky",
+            "silhouette"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "15mm",
+            "aperture": "f/5.6",
+            "shutter": "1/1300s",
+            "iso": "ISO 160",
+            "ev": "-2 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T08:44"
+          }
+        },
+        {
+          "slug": "trees-skies-b-w-04",
+          "thumb": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-04.webp?v=34b80ec2",
+          "thumbAvif": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-04.avif?v=34b80ec2",
+          "full": "full/trees-skies-blacks-whites/trees-skies-b-w-04.webp?v=34b80ec2",
+          "fullAvif": "full/trees-skies-blacks-whites/trees-skies-b-w-04.avif?v=34b80ec2",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-04.webp?v=34b80ec2",
+              "avif": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-04.avif?v=34b80ec2"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/trees-skies-blacks-whites/trees-skies-b-w-04.webp?v=34b80ec2",
+              "avif": "full/trees-skies-blacks-whites/trees-skies-b-w-04.avif?v=34b80ec2"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-04.webp?v=34b80ec2",
+              "avif": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-04.avif?v=34b80ec2"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "fake plastic trees",
+            "sky",
+            "clouds",
+            "silhouette"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "40.8mm",
+            "aperture": "f/5.6",
+            "shutter": "1/3000s",
+            "iso": "ISO 160",
+            "ev": "-2 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T08:35"
+          }
+        },
+        {
+          "slug": "trees-skies-b-w-05",
+          "thumb": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-05.webp?v=3a970762",
+          "thumbAvif": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-05.avif?v=3a970762",
+          "full": "full/trees-skies-blacks-whites/trees-skies-b-w-05.webp?v=3a970762",
+          "fullAvif": "full/trees-skies-blacks-whites/trees-skies-b-w-05.avif?v=3a970762",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-05.webp?v=3a970762",
+              "avif": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-05.avif?v=3a970762"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/trees-skies-blacks-whites/trees-skies-b-w-05.webp?v=3a970762",
+              "avif": "full/trees-skies-blacks-whites/trees-skies-b-w-05.avif?v=3a970762"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-05.webp?v=3a970762",
+              "avif": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-05.avif?v=3a970762"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "fake plastic trees",
+            "sky",
+            "clouds",
+            "silhouette"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "30.5mm",
+            "aperture": "f/5.6",
+            "shutter": "1/3200s",
+            "iso": "ISO 160",
+            "ev": "-2 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T08:35"
+          }
+        },
+        {
+          "slug": "trees-skies-b-w-06",
+          "thumb": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-06.webp?v=adcb7d6f",
+          "thumbAvif": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-06.avif?v=adcb7d6f",
+          "full": "full/trees-skies-blacks-whites/trees-skies-b-w-06.webp?v=adcb7d6f",
+          "fullAvif": "full/trees-skies-blacks-whites/trees-skies-b-w-06.avif?v=adcb7d6f",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-06.webp?v=adcb7d6f",
+              "avif": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-06.avif?v=adcb7d6f"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/trees-skies-blacks-whites/trees-skies-b-w-06.webp?v=adcb7d6f",
+              "avif": "full/trees-skies-blacks-whites/trees-skies-b-w-06.avif?v=adcb7d6f"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-06.webp?v=adcb7d6f",
+              "avif": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-06.avif?v=adcb7d6f"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "window",
+            "sky",
+            "clouds"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/140s",
+            "iso": "ISO 400",
+            "ev": "-0.3 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T10:28"
+          }
+        },
+        {
+          "slug": "trees-skies-b-w-07",
+          "thumb": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-07.webp?v=b7c44cd2",
+          "thumbAvif": "thumbs/trees-skies-blacks-whites/trees-skies-b-w-07.avif?v=b7c44cd2",
+          "full": "full/trees-skies-blacks-whites/trees-skies-b-w-07.webp?v=b7c44cd2",
+          "fullAvif": "full/trees-skies-blacks-whites/trees-skies-b-w-07.avif?v=b7c44cd2",
+          "fullSizes": [
+            {
+              "edge": 1600,
+              "webp": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-07.webp?v=b7c44cd2",
+              "avif": "full-1600/trees-skies-blacks-whites/trees-skies-b-w-07.avif?v=b7c44cd2"
+            },
+            {
+              "edge": 2200,
+              "webp": "full/trees-skies-blacks-whites/trees-skies-b-w-07.webp?v=b7c44cd2",
+              "avif": "full/trees-skies-blacks-whites/trees-skies-b-w-07.avif?v=b7c44cd2"
+            },
+            {
+              "edge": 3840,
+              "webp": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-07.webp?v=b7c44cd2",
+              "avif": "full-3840/trees-skies-blacks-whites/trees-skies-b-w-07.avif?v=b7c44cd2"
+            }
+          ],
+          "width": 2200,
+          "height": 1467,
+          "thumbWidth": 800,
+          "thumbHeight": 533,
+          "tags": [
+            "b&w",
+            "fake plastic trees"
+          ],
+          "meta": {
+            "camera": "Fujifilm X-S20",
+            "focal": "21.5mm",
+            "aperture": "f/5.6",
+            "shutter": "1/100s",
+            "iso": "ISO 200",
+            "ev": "-1.3 EV",
+            "film": "Acros",
+            "recipe": "Grain weak \u00b7 Highlights +4 \u00b7 Auto WB",
+            "taken": "2026-11-28T10:31"
+          }
+        }
+      ]
+    },
     {
       "name": "August 2026",
       "slug": "august-2026",
       "date": "2026-08-02",
-      "order": 1,
+      "order": 4,
       "dateLabel": "Aug 2026",
       "description": null,
       "photoCount": 6,
@@ -268,7 +1923,7 @@
       "name": "Odyssey",
       "slug": "odyssey",
       "date": "2026-08-01",
-      "order": 2,
+      "order": 5,
       "dateLabel": "Aug 2026",
       "description": null,
       "photoCount": 8,
@@ -612,7 +2267,7 @@
       "name": "Arooj",
       "slug": "arooj",
       "date": "2026-07-31",
-      "order": 3,
+      "order": 6,
       "dateLabel": "Jul 2026",
       "description": null,
       "photoCount": 5,
@@ -838,7 +2493,7 @@
       "name": "Pune Kartdrome",
       "slug": "pune-kartdrome",
       "date": "2026-09-27",
-      "order": 4,
+      "order": 7,
       "dateLabel": "Sep 2026",
       "description": null,
       "photoCount": 8,
@@ -1188,7 +2843,7 @@
       "name": "Photowalk 1",
       "slug": "photowalk-1",
       "date": "2026-07-18",
-      "order": 5,
+      "order": 8,
       "dateLabel": "Jul 2026",
       "description": null,
       "photoCount": 18,
@@ -1957,7 +3612,7 @@
       "name": "NGP 2",
       "slug": "ngp-2",
       "date": "2026-11-04",
-      "order": 6,
+      "order": 9,
       "dateLabel": "Nov 2026",
       "description": null,
       "photoCount": 9,
@@ -2341,7 +3996,7 @@
       "name": "NGP 1",
       "slug": "ngp-1",
       "date": "2026-11-04",
-      "order": 7,
+      "order": 10,
       "dateLabel": "Nov2026",
       "description": null,
       "photoCount": 8,
@@ -2689,7 +4344,7 @@
       "name": "Vo Nahin",
       "slug": "vo-nahin",
       "date": "2026-01-23",
-      "order": 8,
+      "order": 11,
       "dateLabel": "Throwback",
       "description": null,
       "photoCount": 10,
@@ -3111,7 +4766,7 @@
       "name": "In Repair",
       "slug": "in-repair",
       "date": "2025-02-02",
-      "order": 9,
+      "order": 12,
       "dateLabel": "Blr 23-26",
       "description": null,
       "photoCount": 15,
@@ -3682,7 +5337,7 @@
       "name": "Soft Sept",
       "slug": "soft-sept",
       "date": "2026-01-30",
-      "order": 10,
+      "order": 13,
       "dateLabel": "Sept 2026",
       "description": null,
       "photoCount": 5,
@@ -3857,7 +5512,7 @@
       "name": "You be you",
       "slug": "you-be-you",
       "date": "2026-09-27",
-      "order": 11,
+      "order": 14,
       "dateLabel": "Sept 2026",
       "description": null,
       "photoCount": 8,
@@ -4212,7 +5867,7 @@
       "name": "First",
       "slug": "first",
       "date": "2026-06-05",
-      "order": 12,
+      "order": 15,
       "dateLabel": "June 2026",
       "description": null,
       "photoCount": 12,
@@ -4722,7 +6377,7 @@
       "name": "Jaipur 2026",
       "slug": "jaipur-2026",
       "date": "2026-01-30",
-      "order": 13,
+      "order": 16,
       "dateLabel": "Jan 2026",
       "description": null,
       "photoCount": 5,
@@ -4943,7 +6598,7 @@
       "name": "Jodhpur 2026",
       "slug": "jodhpur-2026",
       "date": "2026-01-26",
-      "order": 14,
+      "order": 17,
       "dateLabel": "Jan 2026",
       "description": null,
       "photoCount": 12,
@@ -5441,7 +7096,7 @@
       "name": "Udaipur 2026",
       "slug": "udaipur-2026",
       "date": "2026-01-24",
-      "order": 15,
+      "order": 18,
       "dateLabel": "Jan 2026",
       "description": null,
       "photoCount": 4,
@@ -5624,7 +7279,7 @@
       "name": "Mumbai 2026",
       "slug": "mumbai-2026",
       "date": "2026-01-22",
-      "order": 16,
+      "order": 19,
       "dateLabel": "Jan 2026",
       "description": null,
       "photoCount": 9,
@@ -6004,7 +7659,7 @@
       "name": "A stop",
       "slug": "a-stop",
       "date": "2025-07-06",
-      "order": 17,
+      "order": 20,
       "dateLabel": "July 2025",
       "description": null,
       "photoCount": 8,
@@ -6339,7 +7994,7 @@
       "name": "Always room in life for this",
       "slug": "always-room-in-life-for-this",
       "date": "2025-07-05",
-      "order": 18,
+      "order": 21,
       "dateLabel": "July 2025",
       "description": null,
       "photoCount": 16,
@@ -6997,7 +8652,7 @@
       "name": "Fall of Mexican Peanuts",
       "slug": "fall-of-mexican-peanuts",
       "date": "2025-07-05",
-      "order": 19,
+      "order": 22,
       "dateLabel": "July 2025",
       "description": null,
       "photoCount": 7,
@@ -7297,7 +8952,7 @@
       "name": "Puducherry",
       "slug": "puducherry",
       "date": "2025-07-05",
-      "order": 20,
+      "order": 23,
       "dateLabel": "July 2025",
       "description": null,
       "photoCount": 13,
@@ -7851,27 +9506,32 @@
     {
       "name": "people",
       "slug": "people",
-      "count": 77
+      "count": 82
     },
     {
       "name": "sky",
       "slug": "sky",
-      "count": 61
+      "count": 75
+    },
+    {
+      "name": "fake plastic trees",
+      "slug": "fake-plastic-trees",
+      "count": 58
     },
     {
       "name": "architecture",
       "slug": "architecture",
-      "count": 49
-    },
-    {
-      "name": "street",
-      "slug": "street",
-      "count": 40
+      "count": 56
     },
     {
       "name": "b&w",
       "slug": "bw",
-      "count": 37
+      "count": 47
+    },
+    {
+      "name": "street",
+      "slug": "street",
+      "count": 45
     },
     {
       "name": "city",
@@ -7879,14 +9539,14 @@
       "count": 37
     },
     {
-      "name": "fake plastic trees",
-      "slug": "fake-plastic-trees",
-      "count": 34
-    },
-    {
       "name": "clouds",
       "slug": "clouds",
-      "count": 28
+      "count": 32
+    },
+    {
+      "name": "silhouette",
+      "slug": "silhouette",
+      "count": 30
     },
     {
       "name": "portrait",
@@ -7894,14 +9554,19 @@
       "count": 25
     },
     {
-      "name": "silhouette",
-      "slug": "silhouette",
+      "name": "lights",
+      "slug": "lights",
       "count": 23
     },
     {
-      "name": "lights",
-      "slug": "lights",
-      "count": 18
+      "name": "cars",
+      "slug": "cars",
+      "count": 17
+    },
+    {
+      "name": "sun",
+      "slug": "sun",
+      "count": 17
     },
     {
       "name": "sunset",
@@ -7909,14 +9574,14 @@
       "count": 17
     },
     {
-      "name": "cars",
-      "slug": "cars",
-      "count": 16
+      "name": "motion",
+      "slug": "motion",
+      "count": 14
     },
     {
-      "name": "sun",
-      "slug": "sun",
-      "count": 16
+      "name": "landscape",
+      "slug": "landscape",
+      "count": 13
     },
     {
       "name": "night",
@@ -7924,9 +9589,14 @@
       "count": 13
     },
     {
-      "name": "landscape",
-      "slug": "landscape",
+      "name": "still life",
+      "slug": "still-life",
       "count": 12
+    },
+    {
+      "name": "art",
+      "slug": "art",
+      "count": 9
     },
     {
       "name": "mountains",
@@ -7944,6 +9614,11 @@
       "count": 8
     },
     {
+      "name": "window",
+      "slug": "window",
+      "count": 8
+    },
+    {
       "name": "food",
       "slug": "food",
       "count": 7
@@ -7954,34 +9629,14 @@
       "count": 7
     },
     {
-      "name": "still life",
-      "slug": "still-life",
-      "count": 7
-    },
-    {
       "name": "animals",
       "slug": "animals",
       "count": 5
     },
     {
-      "name": "motion",
-      "slug": "motion",
-      "count": 5
-    },
-    {
-      "name": "window",
-      "slug": "window",
-      "count": 5
-    },
-    {
-      "name": "art",
-      "slug": "art",
-      "count": 4
-    },
-    {
       "name": "flowers",
       "slug": "flowers",
-      "count": 4
+      "count": 5
     },
     {
       "name": "moon",
