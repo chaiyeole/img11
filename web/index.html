@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>img11.jpg</title>
   <link rel="icon" type="image/png" href="./favicon.png" />
+  <!-- Apply the saved light/dark choice before the page paints (no flash). -->
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("img11.theme")==="light"?"light":"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
   <link rel="stylesheet" href="./css/style.css" />
   <!-- Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N85JS83V"></script>
@@ -28,6 +30,10 @@
       <span class="label view-sep" aria-hidden="true">&middot;</span>
       <button type="button" id="play-all" class="label play-all" aria-label="Play a slideshow of all photos" title="Play slideshow" hidden>
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z"></path></svg>
+      </button>
+      <button type="button" id="theme-toggle" class="theme-toggle" data-theme-toggle aria-label="Switch to light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
       </button>
     </nav>
   </header>
@@ -53,6 +59,10 @@
     <img id="lightbox-img" alt="" />
     <button class="lightbox-nav next" aria-label="Next">&#8250;</button>
     <button class="lightbox-info-toggle" aria-label="Show photo info (i)" aria-pressed="false">i</button>
+    <button type="button" class="lightbox-theme" data-theme-toggle aria-label="Switch to light mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+    </button>
     <button class="lightbox-play" aria-label="Pause slideshow (space)" aria-pressed="true">
       <svg class="lightbox-ring" viewBox="0 0 36 36" aria-hidden="true">
         <circle class="ring-track" cx="18" cy="18" r="16.5"></circle>
@@ -69,6 +79,7 @@
 
   <script src="./js/format.js"></script>
   <script src="./js/lightbox.js"></script>
+  <script src="./js/theme.js"></script>
   <script src="./js/main.js"></script>
 </body>
 </html>

@@ -5,6 +5,10 @@ const Lightbox = (() => {
   const MAX_DPR = 2;
   // Slideshow: how long each photo stays up, counted from when it has loaded.
   const SLIDE_MS = 5000;
+  // Buttons and cursor fade away after this long with no activity:
+  // quickly in the photo viewer, slower in the slideshow.
+  const IDLE_MS = 3000;
+  const SLIDESHOW_IDLE_MS = 10000;
   const SIZE_NAMES = [
     [1600, "phone version"],
     [2200, "1080p version"],
@@ -32,6 +36,9 @@ const Lightbox = (() => {
   let slideLeft = SLIDE_MS; // ms the running countdown had when it (re)started
   let pausedLeft = null; // ms left on this photo when paused mid-countdown
   let flashEl;
+  let idleTimer = null;
+  let captionFrame = 0;
+  let captionCanvas = null;
   let showInfo = false;
   let photos = [];
   let index = 0;
@@ -61,6 +68,13 @@ const Lightbox = (() => {
     progressEl = overlayEl.querySelector(".lightbox-progress");
     flashEl = overlayEl.querySelector(".lightbox-flash");
     if (playBtn) playBtn.addEventListener("click", togglePlay);
+    // Light / dark switched from the viewer: the background changed, so
+    // re-check which colour the caption and icons need.
+    document.addEventListener("img11:themechange", checkCaption);
+    // Any mouse, touch or scroll activity brings the slideshow buttons back.
+    for (const type of ["pointermove", "pointerdown", "wheel", "touchstart"]) {
+      overlayEl.addEventListener(type, wake, { passive: true });
+    }
     // In a slideshow, clicking / tapping the photo pauses or resumes it.
     imgEl.addEventListener("click", () => {
       if (slideshow) togglePlay();
@@ -80,6 +94,7 @@ const Lightbox = (() => {
     imgEl.addEventListener("load", () => {
       if (showInfo) renderHistogram(photos[index]);
       imgEl.classList.remove("fading");
+      checkCaption();
       scheduleNext();
     });
     // A photo that fails to load shouldn't stall the slideshow.
@@ -94,6 +109,7 @@ const Lightbox = (() => {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(() => {
         if (!overlayEl.classList.contains("open") || !shown) return;
+        checkCaption();
         const pick = chooseSize(photos[index]);
         if (pick.edge > shown.edge) {
           shown = pick;
@@ -109,6 +125,7 @@ const Lightbox = (() => {
     });
     document.addEventListener("keydown", (e) => {
       if (!overlayEl.classList.contains("open")) return;
+      wake();
       if (e.key === "Escape") close();
       else if (e.key === "ArrowLeft") prev();
       else if (e.key === "ArrowRight") next();
@@ -230,6 +247,7 @@ const Lightbox = (() => {
 
   function renderInfo(photo) {
     overlayEl.classList.toggle("info-on", showInfo);
+    checkCaption(); // the photo and caption move when the panel opens or closes
     if (infoBtn) infoBtn.setAttribute("aria-pressed", String(showInfo));
     if (!infoEl) return;
     infoEl.hidden = !showInfo;
@@ -376,6 +394,122 @@ const Lightbox = (() => {
     flash(playing);
   }
 
+  // --- Text and icons over the photo ---------------------------------------
+  // The album name and counter (bottom-left; top-left on phones with info on),
+  // the close × and the ‹ › arrows float over the viewer. When one lands on the
+  // photo itself, pick black or white from the brightness under it, with a soft
+  // glow in the opposite colour. When it sits beside the photo (e.g. square
+  // photos, or info off), it keeps the normal colours. The info panel never
+  // floats on the photo, so it isn't touched.
+  const TONE_PAD = 6; // px around the text / icon that also counts
+  const LIGHT_ABOVE = 0.55; // average brightness (0-1) above which it goes black
+
+  function checkCaption() {
+    cancelAnimationFrame(captionFrame);
+    // Wait a frame so a just-changed layout (new photo, info panel) has settled.
+    captionFrame = requestAnimationFrame(() => {
+      const photo = photoRect();
+      for (const el of toneTargets()) setTone(el, photo && toneUnder(glyphRect(el), photo));
+    });
+  }
+
+  function toneTargets() {
+    // The two caption lines are checked separately: one can be on the photo
+    // while the other is already on the background below it.
+    return [titleEl, counterEl, closeBtn, prevBtn, nextBtn].filter(Boolean);
+  }
+
+  function setTone(el, tone) {
+    el.classList.toggle("on-light", tone === "light");
+    el.classList.toggle("on-dark", tone === "dark");
+  }
+
+  function clearTones() {
+    cancelAnimationFrame(captionFrame);
+    for (const el of toneTargets()) setTone(el, null);
+  }
+
+  // The area the visible text or icon covers: just the text itself, not its
+  // box (the arrow buttons are tall click strips around a small ‹ ›).
+  function glyphRect(el) {
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const r = range.getBoundingClientRect();
+    return r.width && r.height ? r : el.getBoundingClientRect();
+  }
+
+  // Where the photo is actually drawn (object-fit: contain inside the element),
+  // or null if no photo is ready.
+  function photoRect() {
+    if (!overlayEl.classList.contains("open")) return null;
+    if (!imgEl.complete || !imgEl.naturalWidth) return null;
+    const box = imgEl.getBoundingClientRect();
+    const fit = Math.min(box.width / imgEl.naturalWidth, box.height / imgEl.naturalHeight);
+    const w = imgEl.naturalWidth * fit;
+    const h = imgEl.naturalHeight * fit;
+    return { left: box.left + (box.width - w) / 2, top: box.top + (box.height - h) / 2, w, h, fit };
+  }
+
+  // "light" / "dark" for the area under rect, or null when it doesn't touch
+  // the photo (or the photo can't be read).
+  function toneUnder(rect, photo) {
+    const cx0 = rect.left - TONE_PAD;
+    const cy0 = rect.top - TONE_PAD;
+    const cx1 = rect.right + TONE_PAD;
+    const cy1 = rect.bottom + TONE_PAD;
+    const x0 = Math.max(cx0, photo.left);
+    const y0 = Math.max(cy0, photo.top);
+    const x1 = Math.min(cx1, photo.left + photo.w);
+    const y1 = Math.min(cy1, photo.top + photo.h);
+    if (x1 <= x0 || y1 <= y0) return null; // not over the photo at all
+
+    let photoLum;
+    try {
+      const w = 48;
+      const h = Math.max(8, Math.round((w * (y1 - y0)) / (x1 - x0)));
+      captionCanvas = captionCanvas || document.createElement("canvas");
+      captionCanvas.width = w;
+      captionCanvas.height = h;
+      const ctx = captionCanvas.getContext("2d", { willReadFrequently: true });
+      const f = photo.fit;
+      ctx.drawImage(imgEl, (x0 - photo.left) / f, (y0 - photo.top) / f, (x1 - x0) / f, (y1 - y0) / f, 0, 0, w, h);
+      const data = ctx.getImageData(0, 0, w, h).data;
+      let sum = 0;
+      for (let i = 0; i < data.length; i += 4) {
+        sum += 0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2];
+      }
+      photoLum = sum / (data.length / 4) / 255;
+    } catch {
+      return null; // pixels not readable: keep the normal colours
+    }
+
+    // Partly over the photo: the rest is on the plain background, so weigh
+    // that in by area.
+    const share = ((x1 - x0) * (y1 - y0)) / ((cx1 - cx0) * (cy1 - cy0));
+    const lum = photoLum * share + backgroundLum() * (1 - share);
+    return lum > LIGHT_ABOVE ? "light" : "dark";
+  }
+
+  function backgroundLum() {
+    const m = getComputedStyle(overlayEl).backgroundColor.match(/\d+(\.\d+)?/g);
+    if (!m) return 0;
+    const [r, g, b] = m.map(Number);
+    return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+  }
+
+  // Idle: in the viewer and the slideshow, hide the buttons (and cursor) after
+  // IDLE_MS (SLIDESHOW_IDLE_MS in a slideshow) without activity. The photo, caption and info panel stay.
+  // Activity shows them again.
+  function wake() {
+    clearTimeout(idleTimer);
+    idleTimer = null;
+    overlayEl.classList.remove("idle");
+    if (!overlayEl.classList.contains("open")) return;
+    idleTimer = setTimeout(() => {
+      if (overlayEl.classList.contains("open")) overlayEl.classList.add("idle");
+    }, slideshow ? SLIDESHOW_IDLE_MS : IDLE_MS);
+  }
+
   // Centre sign: a brief pause or play sign that fades away.
   function flash(nowPlaying) {
     if (!flashEl) return;
@@ -447,11 +581,15 @@ const Lightbox = (() => {
     }
     show();
     enterFullscreen();
+    wake();
   }
 
   function close() {
     if (!overlayEl.classList.contains("open")) return;
-    overlayEl.classList.remove("open", "slideshow", "paused");
+    overlayEl.classList.remove("open", "slideshow", "paused", "idle");
+    clearTones();
+    clearTimeout(idleTimer);
+    idleTimer = null;
     if (flashEl) flashEl.classList.remove("show-pause", "show-play");
     slideshow = false;
     playing = false;
